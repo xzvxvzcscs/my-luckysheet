@@ -719,6 +719,22 @@ const sheetmanage = {
             data = file.data && file.data.length > 0 ? file.data : datagridgrowth([], row, column),
             celldata = file.celldata;
         if (file.data && file.data.length > 0) {
+            // 已加载的数据可能包含空洞、null 行或不等长行，先补齐网格再恢复单元格格式。
+            // 保留 data 中的编辑结果，避免使用旧 celldata 覆盖。
+            const width = data.reduce(
+                (max, rowData) => (Array.isArray(rowData) ? Math.max(max, rowData.length) : max),
+                Math.max(Number(column) || 0, 1),
+            );
+            for (let r = 0; r < data.length; r++) {
+                if (!Array.isArray(data[r])) {
+                    data[r] = [];
+                }
+                for (let c = 0; c < width; c++) {
+                    if (data[r][c] === undefined) {
+                        data[r][c] = null;
+                    }
+                }
+            }
             for (let i = 0; i < data.length; i++) {
                 for (let j = 0; j < data[0].length; j++) {
                     setcellvalue(i, j, data, data[i][j], undefined, false);
