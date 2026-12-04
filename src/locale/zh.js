@@ -6488,6 +6488,8 @@ export default {
         borderInside: "内侧",
         borderHorizontal: "内侧横线",
         borderVertical: "内侧竖线",
+        borderDiagonalLeft: '内侧斜杠',
+        borderDiagonalRight: '内侧反斜杠',
         borderColor: "边框颜色",
         borderSize: "边框粗细",
     },

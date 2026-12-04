@@ -6197,7 +6197,9 @@ export default {
         borderOutside   : '外側',
         borderInside    : '內側',
         borderHorizontal: '內側橫線',
-        borderVertical  : '內側分隔號',
+        borderVertical  : '內側豎線',
+        borderDiagonalLeft: '內側斜杠',
+        borderDiagonalRight: '內側反斜杠',
         borderColor     : '邊框顏色',
         borderSize      : '邊框粗細'
     },

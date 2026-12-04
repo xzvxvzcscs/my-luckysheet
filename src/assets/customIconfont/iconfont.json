@@ -1,0 +1,23 @@
+{
+  "id": "5258692",
+  "name": "luckysheet",
+  "font_family": "iconfont-luckysheet",
+  "css_prefix_text": "luckysheet-iconfont-",
+  "description": "luckysheet源码图标库",
+  "glyphs": [
+    {
+      "icon_id": "7582866",
+      "name": "border-diagonal-righ",
+      "font_class": "border-diagonal-righ",
+      "unicode": "e93d",
+      "unicode_decimal": 59709
+    },
+    {
+      "icon_id": "7599466",
+      "name": "border-diagonal-left",
+      "font_class": "border-diagonal-left",
+      "unicode": "e978",
+      "unicode_decimal": 59768
+    }
+  ]
+}

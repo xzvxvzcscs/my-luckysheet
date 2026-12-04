@@ -1423,6 +1423,8 @@ const iconfontObjects = {
         "border-inside": " iconfont-luckysheet luckysheet-iconfont-neikuangxian",
         "border-horizontal": " iconfont-luckysheet luckysheet-iconfont-neikuanghengxian",
         "border-vertical": " iconfont-luckysheet luckysheet-iconfont-neikuangshuxian",
+        "border-diagonal-left":" iconfont-luckysheet luckysheet-iconfont-border-diagonal-left",
+        "border-diagonal-right":" iconfont-luckysheet luckysheet-iconfont-border-diagonal-righ",
     },
     align: {
         left: " iconfont-luckysheet luckysheet-iconfont-wenbenzuoduiqi",

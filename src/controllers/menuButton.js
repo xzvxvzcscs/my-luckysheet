@@ -1270,6 +1270,18 @@ const menuButton = {
                         example:
                             '<div class="luckysheet-icon luckysheet-inline-block luckysheet-material-icon luckysheet-mousedown-cancel" style="user-select: none;opacity:1;"> <div aria-hidden="true" class="luckysheet-icon-img-container luckysheet-icon-img luckysheet-icon-border-vertical iconfont-luckysheet luckysheet-iconfont-neikuangshuxian" style="user-select: none;"> </div> </div>',
                     },
+                    {
+                        text: locale_border.borderDiagonalLeft,
+                        value: "border-diagonal-left",
+                        example:
+                            '<div class="luckysheet-icon luckysheet-inline-block luckysheet-material-icon luckysheet-mousedown-cancel" style="user-select: none;opacity:1;"> <div aria-hidden="true" class="luckysheet-icon-img-container luckysheet-icon-img luckysheet-icon-border-vertical iconfont-luckysheet luckysheet-iconfont-border-diagonal-left" style="user-select: none;"> </div> </div>',
+                    },
+                    {
+                        text: locale_border.borderDiagonalRight,
+                        value: "border-diagonal-right",
+                        example:
+                            '<div class="luckysheet-icon luckysheet-inline-block luckysheet-material-icon luckysheet-mousedown-cancel" style="user-select: none;opacity:1;"> <div aria-hidden="true" class="luckysheet-icon-img-container luckysheet-icon-img iconfont-luckysheet luckysheet-iconfont-border-diagonal-righ" style="user-select: none;"> </div> </div>',
+                    },
                     { text: "", value: "split", example: "" },
                     {
                         text:

@@ -6188,6 +6188,8 @@ export default {
         borderInside:'borderInside',
         borderHorizontal:'borderHorizontal',
         borderVertical:'borderVertical',
+        borderDiagonalLeft: "borderDiagonalLeft",
+        borderDiagonalRight: "borderDiagonalRight",
         borderColor:'borderColor',
         borderSize:'borderSize',
     },
