@@ -54,6 +54,7 @@ import Store from "../store";
 import locale from "../locale/locale";
 import { checkTheStatusOfTheSelectedCells, frozenFirstRow, frozenFirstColumn } from "../global/api";
 import escapeHtml from "escape-html";
+import { notifyDiagonalBorderChanged } from "../global/diagonalBorder";
 import { getFontName, getFontKey, getFontFamily, getCellFont, getFontState } from "../utils/font";
 
 const menuButton = {
@@ -1191,6 +1192,9 @@ const menuButton = {
             Store.config = cfg;
             Store.luckysheetfile[getSheetIndex(Store.currentSheetIndex)].config = Store.config;
 
+            notifyDiagonalBorderChanged(borderInfo,
+                Store.luckysheetfile[getSheetIndex(Store.currentSheetIndex)], Store.flowdata);
+
             setTimeout(function() {
                 luckysheetrefreshgrid();
             }, 1);
@@ -1601,6 +1605,9 @@ const menuButton = {
 
                     Store.config = cfg;
                     Store.luckysheetfile[getSheetIndex(Store.currentSheetIndex)].config = Store.config;
+
+                    notifyDiagonalBorderChanged(borderInfo,
+                        Store.luckysheetfile[getSheetIndex(Store.currentSheetIndex)], Store.flowdata);
 
                     setTimeout(function() {
                         luckysheetrefreshgrid();

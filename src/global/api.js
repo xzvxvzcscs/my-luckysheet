@@ -3,6 +3,7 @@ import { replaceHtml, getObjType, chatatABC, luckysheetactiveCell } from "../uti
 import { getSheetIndex, getluckysheet_select_save, getluckysheetfile } from "../methods/get";
 import locale from "../locale/locale";
 import method from './method';
+import { notifyDiagonalBorderChanged } from './diagonalBorder';
 import formula from './formula';
 import func_methods from "./func_methods";
 import tooltip from "./tooltip";
@@ -441,6 +442,11 @@ export function setCellFormat(row, column, attr, value, options = {}) {
         file.config = cfg;
         file.data = targetSheetData;
     }
+
+    // if (attr === 'bd') {
+    //     notifyDiagonalBorderChanged(cfg.borderInfo[cfg.borderInfo.length - 1],
+    //         file, targetSheetData, { row: [row, row], column: [column, column] });
+    // }
 
     if (success && typeof success === 'function') {
         success(cellData);
